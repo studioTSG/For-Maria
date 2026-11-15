@@ -1,0 +1,213 @@
+
+/* ==========================================
+   MARTYRS JUL – JULEMELDINGER
+
+   Endre teksten mellom anførselstegnene.
+   Bruk \n for linjeskift i meldingene.
+   ========================================== */
+
+const julemeldinger = {
+    1: "Skriv melding for 1. desember her ❤️",
+    2: "Skriv melding for 2. desember her ❤️",
+    3: "Skriv melding for 3. desember her ❤️",
+    4: "Skriv melding for 4. desember her ❤️",
+    5: "Skriv melding for 5. desember her ❤️",
+    6: "Skriv melding for 6. desember her ❤️",
+    7: "Skriv melding for 7. desember her ❤️",
+    8: "Skriv melding for 8. desember her ❤️",
+    9: "Skriv melding for 9. desember her ❤️",
+    10: "Skriv melding for 10. desember her ❤️",
+    11: "Skriv melding for 11. desember her ❤️",
+    12: "Skriv melding for 12. desember her ❤️",
+    13: "Skriv melding for 13. desember her ❤️",
+    14: "Skriv melding for 14. desember her ❤️",
+    15: "Skriv melding for 15. desember her ❤️",
+    16: "Skriv melding for 16. desember her ❤️",
+    17: "Skriv melding for 17. desember her ❤️",
+    18: "Skriv melding for 18. desember her ❤️",
+    19: "Skriv melding for 19. desember her ❤️",
+    20: "Skriv melding for 20. desember her ❤️",
+    21: "Skriv melding for 21. desember her ❤️",
+    22: "Skriv melding for 22. desember her ❤️",
+    23: "Skriv melding for 23. desember her ❤️",
+    24: "Skriv melding for julaften her ❤️"
+};
+
+/* ==========================================
+   KALENDERFUNKSJONER
+   ========================================== */
+
+const kalenderAar = 2026;
+
+const calendarGrid = document.getElementById("calendar-grid");
+const modal = document.getElementById("calendar-modal");
+const modalTitle = document.getElementById("modal-title");
+const modalMessage = document.getElementById("modal-message");
+const modalClose = document.getElementById("modal-close");
+
+const dateFormatter = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Oslo",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+});
+
+function norskDato() {
+    const parts = dateFormatter.formatToParts(new Date());
+
+    const getPart = type =>
+        Number(parts.find(part => part.type === type).value);
+
+    return {
+        year: getPart("year"),
+        month: getPart("month"),
+        day: getPart("day")
+    };
+}
+
+function kanAapnes(dag) {
+    const today = norskDato();
+
+    if (today.year > kalenderAar) {
+        return true;
+    }
+
+    if (today.year < kalenderAar) {
+        return false;
+    }
+
+    if (today.month > 12) {
+        return true;
+    }
+
+    if (today.month < 12) {
+        return false;
+    }
+
+    return today.day >= dag;
+}
+
+function erAapnet(dag) {
+    return localStorage.getItem(
+        `martyrs-jul-${kalenderAar}-${dag}`
+    ) === "opened";
+}
+
+function lagKalender() {
+    calendarGrid.innerHTML = "";
+
+    for (let dag = 1; dag <= 24; dag++) {
+        const tilgjengelig = kanAapnes(dag);
+        const aapnet = erAapnet(dag);
+
+        const luke = document.createElement("button");
+        luke.type = "button";
+        luke.className = "calendar-door";
+
+        if (!tilgjengelig) {
+            luke.classList.add("locked");
+            luke.disabled = true;
+            luke.setAttribute(
+                "aria-label",
+                `${dag}. desember – låst`
+            );
+        } else if (aapnet) {
+            luke.classList.add("opened");
+        }
+
+        if (dag === 24) {
+            luke.classList.add("christmas-eve");
+        }
+
+        const nummer = document.createElement("span");
+        nummer.className = "door-number";
+        nummer.textContent = dag;
+
+        const ikon = document.createElement("span");
+        ikon.className = "door-icon";
+
+        if (!tilgjengelig) {
+            ikon.textContent = "🔒";
+        } else if (aapnet) {
+            ikon.textContent = "♥";
+        } else {
+            ikon.textContent = "✦";
+        }
+
+        luke.append(nummer, ikon);
+
+        if (tilgjengelig) {
+            luke.addEventListener("click", () => {
+                aapneLuke(dag);
+            });
+        }
+
+        calendarGrid.appendChild(luke);
+    }
+}
+
+let previousFocus = null;
+
+function aapneLuke(dag) {
+    // Sjekk datoen på nytt ved hvert klikk
+    if (!kanAapnes(dag)) {
+        return;
+    }
+
+    localStorage.setItem(
+        `martyrs-jul-${kalenderAar}-${dag}`,
+        "opened"
+    );
+
+    modalTitle.textContent = `${dag}. desember`;
+    modalMessage.textContent = julemeldinger[dag];
+
+    previousFocus = document.activeElement;
+    modal.hidden = false;
+
+    modalClose.focus();
+
+    lagKalender();
+}
+
+function lukkLuke() {
+    modal.hidden = true;
+
+    if (previousFocus && previousFocus.isConnected) {
+        previousFocus.focus();
+    }
+}
+
+modalClose.addEventListener("click", lukkLuke);
+
+modal.addEventListener("click", event => {
+    if (event.target === modal) {
+        lukkLuke();
+    }
+});
+
+document.addEventListener("keydown", event => {
+    if (modal.hidden) return;
+
+    if (event.key === "Escape") {
+        lukkLuke();
+    }
+
+    // Hold tastaturfokus inne i meldingsvinduet
+    if (event.key === "Tab") {
+        event.preventDefault();
+        modalClose.focus();
+    }
+});
+
+// Oppdater kalenderen når siden åpnes igjen
+document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+        lagKalender();
+    }
+});
+
+window.addEventListener("focus", lagKalender);
+
+// Første visning
+lagKalender();

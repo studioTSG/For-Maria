@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martyrs jul 🎄</title>
+    <link rel="stylesheet" href="jul.css?v=1">
+    <script src="js/jul.js?v=1" defer></script>
+</head>
+<body class="christmas-page">
+
+    <main class="calendar-page">
+
+        <a href="index.html" class="christmas-back">
+            ← Tilbake til forsiden
+        </a>
+
+        <header class="calendar-header">
+            <p class="calendar-eyebrow">
+                EN LITEN BIT AV JULEN, BARE TIL DEG
+            </p>
+
+            <h1>Martyrs jul <span>♥</span></h1>
+
+            <p class="calendar-intro">
+                24 små luker. 24 små beskjeder.
+                Én om dagen, bare til deg.
+            </p>
+        </header>
+
+        <section
+            id="calendar-grid"
+            class="calendar-grid"
+            aria-label="Julekalender med 24 luker">
+        </section>
+
+        <p class="calendar-footer">
+            Laget med kjærlighet, fra din BoojiBoo ❤️
+        </p>
+
+    </main>
+
+    <div id="calendar-modal" class="calendar-modal" hidden>
+        <div class="calendar-modal-card"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modal-title">
+
+            <button id="modal-close"
+                    class="modal-close"
+                    aria-label="Lukk">
+                &times;
+            </button>
+
+            <p class="modal-eyebrow">EN LITEN HILSEN</p>
+            <h2 id="modal-title"></h2>
+            <p id="modal-message" class="modal-message"></p>
+
+            <span class="modal-heart">♥</span>
+        </div>
+    </div>
+
+</body>
+</html>

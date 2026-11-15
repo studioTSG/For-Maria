@@ -177,6 +177,13 @@ loadProof(square, index);
     }
 
     updateProgress();
+
+    updateProgress();
+
+saveSharedSquare(
+    index,
+    square.classList.contains("completed")
+);
 });
 
 });
