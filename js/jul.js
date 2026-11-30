@@ -7,7 +7,7 @@
    ========================================== */
 
 const julemeldinger = {
-    1: "Skriv melding for 1. desember her ❤️",
+    1: "Hei! Jeg håper denne kalenderen gleder litt. Lykke til med siste prøve i dag ❤️",
     2: "Skriv melding for 2. desember her ❤️",
     3: "Skriv melding for 3. desember her ❤️",
     4: "Skriv melding for 4. desember her ❤️",
