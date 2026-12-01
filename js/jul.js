@@ -8,7 +8,7 @@
 
 const julemeldinger = {
     1: "Hei! Jeg håper denne kalenderen gleder litt. Lykke til med siste prøve i dag ❤️",
-    2: "Skriv melding for 2. desember her ❤️",
+    2: "God morgen jenta mi! Jeg skriver denne imens jeg facetimer deg og du steller deg før bursdag. Du er vakker as! Nyt dagen - sees om 14 dager bare ❤️",
     3: "Skriv melding for 3. desember her ❤️",
     4: "Skriv melding for 4. desember her ❤️",
     5: "Skriv melding for 5. desember her ❤️",
