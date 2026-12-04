@@ -19,7 +19,12 @@ const julemeldinger = {
     Aldri la noen overbevise deg om noe annet
     
     Veldig glad i deg ❤️`,
-    5: "Skriv melding for 5. desember her ❤️",
+    5: `
+    - "Hei Angel"
+
+    - "Hei Stitch, hva skjer?"
+    
+    - "Jeg digger at du er min Boojiboo ❤️`,
     6: "Skriv melding for 6. desember her ❤️",
     7: "Skriv melding for 7. desember her ❤️",
     8: "Skriv melding for 8. desember her ❤️",
