@@ -31,7 +31,10 @@ const julemeldinger = {
     Takk for tidenes overnatting natt til lørdag
     
     Vi sees om BARE 10 DAGER! ❤️`,
-    7: "Skriv melding for 7. desember her ❤️",
+    7: `
+    Jeg er veldig glad i deg Maria ❤️
+    
+Ha en strålende stranddag!`,
     8: "Skriv melding for 8. desember her ❤️",
     9: "Skriv melding for 9. desember her ❤️",
     10: "Skriv melding for 10. desember her ❤️",
