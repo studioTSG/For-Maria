@@ -35,7 +35,8 @@ const julemeldinger = {
     Jeg er veldig glad i deg Maria ❤️
     
 Ha en strålende stranddag!`,
-    8: "Skriv melding for 8. desember her ❤️",
+    8: `Halla søta ;)
+    Gleder meg til å ta av deg klærne - venta, sa jeg det høyt?! ❤️`,
     9: "Skriv melding for 9. desember her ❤️",
     10: "Skriv melding for 10. desember her ❤️",
     11: "Skriv melding for 11. desember her ❤️",
