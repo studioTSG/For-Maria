@@ -37,7 +37,9 @@ const julemeldinger = {
 Ha en strålende stranddag!`,
     8: `Halla søta ;)
     Gleder meg til å ta av deg klærne - venta, sa jeg det høyt?! ❤️`,
-    9: "Skriv melding for 9. desember her ❤️",
+    9: `Noen ganer føler jeg at jeg lever i en film - for oss to: "It's been a movie"
+    Og jeg gleder meg til fortsettelsen!
+    Kos deg med middag og kino i dag ❤️`,
     10: "Skriv melding for 10. desember her ❤️",
     11: "Skriv melding for 11. desember her ❤️",
     12: "Skriv melding for 12. desember her ❤️",
