@@ -40,7 +40,10 @@ Ha en strålende stranddag!`,
     9: `Noen ganger føler jeg at jeg lever i en film - for oss to: "It's been a movie"
     Og jeg gleder meg til fortsettelsen!
     Kos deg med middag og kino i dag ❤️`,
-    10: "Skriv melding for 10. desember her ❤️",
+    10: `Husker du taco-kvelden hvor vi pratet i sofaen til klokken var over fire?
+    Og morgenen etterpå da vi skilte lag på National?
+    Der vi delte et kyss og stille for oss selv sa "sees snart".
+    Og siden da har jeg blitt ufattelig glad i deg og en beundrer av oss ❤️`,
     11: "Skriv melding for 11. desember her ❤️",
     12: "Skriv melding for 12. desember her ❤️",
     13: "Skriv melding for 13. desember her ❤️",
