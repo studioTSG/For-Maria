@@ -40,13 +40,18 @@ Ha en strålende stranddag!`,
     9: `Noen ganger føler jeg at jeg lever i en film - for oss to: "It's been a movie"
     Og jeg gleder meg til fortsettelsen!
     Kos deg med middag og kino i dag ❤️`,
-    10: `Husker du taco-kvelden hvor vi pratet i sofaen til klokken var over fire?
-    Og morgenen etterpå da vi skilte lag på National?
-    Der vi delte et kyss og stille for oss selv sa "sees snart".
-    Og siden da har jeg blitt ufattelig glad i deg og en beundrer av oss ❤️`,
+    10: `Det er allerede 10. desember - whaaaat!?
+    Under en uke til jeg kan plage deg i timesvis i strekk
+    Og som jeg gleder meg!
+    Jeg er veldig takknemlig for deg; for hvor snill og god du er med meg ❤️`,
     11: "Skriv melding for 11. desember her ❤️",
     12: "Skriv melding for 12. desember her ❤️",
-    13: "Skriv melding for 13. desember her ❤️",
+    13: `Tenk at det i dag er 350 dager siden vår første date! 
+    350 dager siden vi tok en kaffe på Adamstuen og gikk opp på toppen av St. Hanshaugen.
+    Da kjente vi hverandre ikke i det hele tatt. Jeg viste bare at jeg stortrivdes i energien din.
+    Du var hyggelig, blid og varm. Du fremstod samtidig klok og sterk.
+    Og siden da har jeg hver dag fått bekreftet dette!
+    Jeg er veldig glad i deg ❤️`,
     14: "Skriv melding for 14. desember her ❤️",
     15: "Skriv melding for 15. desember her ❤️",
     16: `Dagen er endelig kommet!
