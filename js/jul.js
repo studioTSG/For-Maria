@@ -46,8 +46,13 @@ Ha en strålende stranddag!`,
     13: "Skriv melding for 13. desember her ❤️",
     14: "Skriv melding for 14. desember her ❤️",
     15: "Skriv melding for 15. desember her ❤️",
-    16: "Skriv melding for 16. desember her ❤️",
-    17: "Skriv melding for 17. desember her ❤️",
+    16: `Dagen er endelig kommet!
+    Ha en behaglig og trygg reise
+    Jeg venter på deg ❤️`,
+    17: `"Psssst"
+    "I dag kan du stjele så mange kyss du vil"
+    "Og jeg skal ikke sette deg på "slemmelisten"
+    - Julenissen ❤️`,
     18: "Skriv melding for 18. desember her ❤️",
     19: "Skriv melding for 19. desember her ❤️",
     20: "Skriv melding for 20. desember her ❤️",
