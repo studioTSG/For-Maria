@@ -44,7 +44,9 @@ Ha en strålende stranddag!`,
     Under en uke til jeg kan plage deg i timesvis i strekk
     Og som jeg gleder meg!
     Jeg er veldig takknemlig for deg; for hvor snill og god du er med meg ❤️`,
-    11: "Skriv melding for 11. desember her ❤️",
+    11: `Tiden flyr! 2 dager til du reiser hjem og 5 til du reiser opp hit!
+    Og jeg er så takknemlig for at du tar turen - da kan vi si skikkleig god jul ;)
+    Veldig glad i deg - du er best ❤️`,
     12: "Skriv melding for 12. desember her ❤️",
     13: `Tenk at det i dag er 350 dager siden vår første date! 
     350 dager siden vi tok en kaffe på Adamstuen og gikk opp på toppen av St. Hanshaugen.
