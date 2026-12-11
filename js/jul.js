@@ -47,13 +47,17 @@ Ha en strålende stranddag!`,
     11: `Tiden flyr! 2 dager til du reiser hjem og 5 til du reiser opp hit!
     Og jeg er så takknemlig for at du tar turen - da kan vi si skikkleig god jul ;)
     Veldig glad i deg - du er best ❤️`,
-    12: "Skriv melding for 12. desember her ❤️",
+    12: `God morgen Maria ❤️
+    Nyt den siste dagen din der nede. Så håper jeg du får litt godvær!
+    Det virker som de siste ukene etter du flyttet har vær ganske fine - 
+    og det er jeg veldig glad for!
+    Digger deg og alle de hundrevis av gode samtalene våre!`,
     13: `Tenk at det i dag er 350 dager siden vår første date! 
     350 dager siden vi tok en kaffe på Adamstuen og gikk opp på toppen av St. Hanshaugen.
     Da kjente vi hverandre ikke i det hele tatt. Jeg viste bare at jeg stortrivdes i energien din.
     Du var hyggelig, blid og varm. Du fremstod samtidig klok og sterk.
     Og siden da har jeg hver dag fått bekreftet dette!
-    Jeg er veldig glad i deg ❤️`,
+    Jeg er veldig glad i deg og god tur ❤️`,
     14: "Skriv melding for 14. desember her ❤️",
     15: "Skriv melding for 15. desember her ❤️",
     16: `Dagen er endelig kommet!
