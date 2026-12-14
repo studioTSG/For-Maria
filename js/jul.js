@@ -58,8 +58,9 @@ Ha en strålende stranddag!`,
     Du var hyggelig, blid og varm. Du fremstod samtidig klok og sterk.
     Og siden da har jeg hver dag fått bekreftet dette!
     Jeg er veldig glad i deg og god tur ❤️`,
-    14: "Skriv melding for 14. desember her ❤️",
-    15: "Skriv melding for 15. desember her ❤️",
+    14: `Håper reisedagen går bra!
+    I dag lander du i Oslo - helt utrolig ❤️`,
+    15: "Kos deg hjemme i Oslo med Reggi og fam, vi sees i morgen ❤️",
     16: `Dagen er endelig kommet!
     Ha en behaglig og trygg reise
     Jeg venter på deg ❤️`,
@@ -67,7 +68,9 @@ Ha en strålende stranddag!`,
     "I dag kan du stjele så mange kyss du vil"
     "Og jeg skal ikke sette deg på "slemmelisten"
     - Julenissen ❤️`,
-    18: "Skriv melding for 18. desember her ❤️",
+    18: `Takk for så utrolig hyggelige timer!
+    Du aner ikke hvor taknemlig jeg er for at du gidder å besøke meg
+    Du er best! ❤️`,
     19: "Skriv melding for 19. desember her ❤️",
     20: "Skriv melding for 20. desember her ❤️",
     21: "Skriv melding for 21. desember her ❤️",
