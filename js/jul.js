@@ -71,8 +71,15 @@ Ha en strålende stranddag!`,
     18: `Takk for så utrolig hyggelige timer!
     Du aner ikke hvor taknemlig jeg er for at du gidder å besøke meg
     Du er best! ❤️`,
-    19: "Skriv melding for 19. desember her ❤️",
-    20: "Skriv melding for 20. desember her ❤️",
+    19: `I dag er det ett år siden jeg så deg for første gang
+    Det var et magisk øyeblikk og noe av det beste jeg vet er å gå igjennom den dagen om igjen og om igjen med deg
+    Jeg kommer aldri til å bli lei av den historien
+    God bedring, jeg digger deg så mye ❤️`,
+    20: `God tur nedover i dag
+    Jeg håper formen er bedre sånn at reisen ikke blir alt for slitsom
+    Ønsker deg en strålende jul
+    Veldig glad i deg
+    - Titi ❤️`,
     21: "Skriv melding for 21. desember her ❤️",
     22: "Skriv melding for 22. desember her ❤️",
     23: "Skriv melding for 23. desember her ❤️",
