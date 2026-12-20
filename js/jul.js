@@ -80,7 +80,13 @@ Ha en strålende stranddag!`,
     Ønsker deg en strålende jul
     Veldig glad i deg
     - Titi ❤️`,
-    21: "Skriv melding for 21. desember her ❤️",
+    21: `Wht det er bare tre dager til julaften!?
+    Denne kalenderen har gått kjapt syns jeg. Vært veldig hyggelig å bruke kvelden eller pausene i lesingen på å skrive beskjeder til deg
+    Fortsatt tre igjen hehe :)
+    Det var så utrolig godt å se deg for noen dager siden.
+    Gikk jo alt for fort og var helt umulig å ta innover meg at du er ferdig på utveksling og lande litt sammen
+    Så jeg gleder meg til romjula og januar hvor vi får landet lit skikkelig
+    DU er KUL – aldri tro noe annet ❤️`,
     22: "Skriv melding for 22. desember her ❤️",
     23: "Skriv melding for 23. desember her ❤️",
     24: "Skriv melding for julaften her ❤️"
