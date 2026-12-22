@@ -87,7 +87,10 @@ Ha en strålende stranddag!`,
     Gikk jo alt for fort og var helt umulig å ta innover meg at du er ferdig på utveksling og lande litt sammen
     Så jeg gleder meg til romjula og januar hvor vi får landet lit skikkelig
     DU er KUL – aldri tro noe annet ❤️`,
-    22: "Skriv melding for 22. desember her ❤️",
+    22: `TO dager til julaften. Ville saker!
+    I dag blir jeg ferdig med siste eksamen. Det er ulovelig sent.
+    Jeg savner deg masse og håper du har det fint med fammen i Portugal
+    Veldig glad i deg ❤️`,
     23: "Skriv melding for 23. desember her ❤️",
     24: "Skriv melding for julaften her ❤️"
 };
