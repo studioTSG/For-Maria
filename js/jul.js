@@ -91,7 +91,11 @@ Ha en strålende stranddag!`,
     I dag blir jeg ferdig med siste eksamen. Det er ulovelig sent.
     Jeg savner deg masse og håper du har det fint med fammen i Portugal
     Veldig glad i deg ❤️`,
-    23: "Skriv melding for 23. desember her ❤️",
+    23: `Skjera peneste ;)
+    Jeg syns du er råkul!
+    Kos deg med fammelam og hils bestemor
+    Takk for at du ringte i går, det satte jeg stor pris på
+    Juleaften i morgen ❤️`,
     24: "Skriv melding for julaften her ❤️"
 };
 
