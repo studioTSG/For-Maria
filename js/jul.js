@@ -96,7 +96,10 @@ Ha en strålende stranddag!`,
     Kos deg med fammelam og hils bestemor
     Takk for at du ringte i går, det satte jeg stor pris på
     Juleaften i morgen ❤️`,
-    24: "Skriv melding for julaften her ❤️"
+    24: `GOOOOOD JUUUUUL
+    For et år det har vært. Hele 2026 har handlet om å bli bedre og bedre kjent med deg!
+    Jeg er stormforelsket. Det føles rart, men sååååå godt
+    Glad i deg og ha en fin dag og kveld!  ❤️`
 };
 
 /* ==========================================
